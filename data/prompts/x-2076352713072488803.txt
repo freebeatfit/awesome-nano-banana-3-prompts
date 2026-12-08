@@ -1,0 +1,43 @@
+Gemini nano Banana image. 
+Prompt{
+  "image_description": {
+    "subject": {
+      "gender": "female",
+      "hair": "short, wavy, dark auburn/reddish-brown color",
+      "facial_features": {
+        "smile": "warm, smiling with teeth visible",
+        "eyes": "brown",
+        "complexion": "clear, natural skin texture"
+      },
+      "attire": {
+        "outfit_1_left_and_right": "beige-colored turtleneck sweater",
+        "outfit_2_center": "dark olive green professional blazer and matching tailored trousers, paired with a light beige button-down shirt"
+      },
+      "accessories": {
+        "earrings": "textured gold-toned circular drop earrings"
+      }
+    },
+    "setting": {
+      "background": "professional office environment",
+      "details": [
+        "wooden desk",
+        "laptop",
+        "large green potted plant (aloe vera)",
+        "minimalist artwork on the wall",
+        "natural interior lighting"
+      ]
+    },
+    "composition": {
+      "layout": "three-panel triptych collage",
+      "panel_1_left": "close-up portrait (upper torso)",
+      "panel_2_center": "full-body professional shot",
+      "panel_3_right": "extreme close-up face shot"
+    },
+    "technical_specifications": {
+      "resolution": "4k",
+      "style": "photorealistic",
+      "lighting": "soft, diffused professional studio lighting",
+      "quality": "high-detail, sharp focus, cinematic photography"
+    }
+  }
+}

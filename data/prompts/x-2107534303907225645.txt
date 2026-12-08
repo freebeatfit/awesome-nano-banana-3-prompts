@@ -1,0 +1,10 @@
+{
+  "subject": "an adult's right hand, palm facing camera, all five fingers spread",
+  "markings": "the numbers 1, 2, 3, 4, 5 written in black marker on the fingertips, thumb = 1 through little finger = 5",
+  "accessory": "a vintage steel wristwatch on the wrist, dial facing camera, hands showing 3:15",
+  "texture_1": "chunky cream cable-knit wool sleeve pushed up to mid-forearm, individual fibres visible",
+  "texture_2": "small water droplets on the skin of the palm",
+  "background": "dark slate grey seamless backdrop",
+  "camera": "100mm macro lens, f/8, studio softbox from the left",
+  "rules": ["exactly five fingers", "correct anatomy and knuckle creases", "numbers sharp and in the stated order", "watch time exactly as stated", "photoreal, no plastic skin"]
+}

@@ -1,0 +1,36 @@
+"image_description": {
+    "subject": {
+      "gender": "female",
+      "hair": "deep navy blue, shoulder-length, textured waves",
+      "eyes": "hazel-green",
+      "makeup": "smokey dark eyeshadow, defined eyeliner, deep plum lipstick",
+      "accessories": "intricate silver dangling earrings with blue gemstones"
+    },
+    "outfits": {
+      "left_panel": {
+        "garment": "sleeveless cowl-neck velvet top",
+        "color": "charcoal grey/dark slate"
+      },
+      "center_panel": {
+        "suit": "velvet tailored power suit",
+        "suit_color": "deep royal purple",
+        "shirt": "black sheer lace button-up blouse",
+        "belt": "black leather belt with silver buckle",
+        "accessories": "stacked silver bangles, classic gold loafers"
+      },
+      "right_panel": {
+        "garment": "matching deep royal purple velvet blazer"
+      }
+    },
+    "environment": {
+      "style": "moody, artistic, sophisticated",
+      "left_panel_background": "blurred library/book shelves",
+      "center_panel_background": "artist studio with canvas, dark vintage rug, wooden floor, dimly lit interior",
+      "lighting": "dramatic, soft studio lighting, high contrast"
+    },
+    "technical_specifications": {
+      "format": "triptych collage",
+      "style": "hyper-realistic photography",
+      "quality": "4k, high resolution, sharp focus, cinematic lighting, intricate textures"
+    }
+  }

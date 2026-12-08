@@ -1,0 +1,11 @@
+A candid couple photo of the Woman's Look and Man's Look in the Setting, engaged in the Activity. Render it as the Camera Type, with soft focus, smeared facial detail, color noise, dim uneven indoor light and low-resolution compression. Use awkward webcam framing from a desk-level angle, with a slight tilt and casually cropped shoulders or arms. Include the Era Props naturally in the booth. The couple should look genuinely close and relaxed, with real skin, messy everyday hair and no heavy retouching. Use Face Reference for the matching faces when applicable. Make it feel like an unedited early-2000s personal photo from an old Facebook album or MSN chat, not a modern image with a retro filter. No date stamp, text, watermark, modern electronics or current fashion. Output in the Format.
+
+Use these details:
+Woman's Look: "Young woman in her early 20s with straight black hair, a casual graphic T-shirt and a loose zip hoodie"
+Man's Look: "Young man in his early 20s with a thin mustache, tousled hair and a worn casual sweatshirt"
+Setting: "A cramped internet cafe booth with a laminate desk, worn carpet, beige walls and bulky CRT monitors"
+Activity: "Leaning close together and looking into the webcam during an online chat"
+Camera Type: "Low-resolution built-in webcam capture from a chunky desktop computer"
+Era Props: ["Wired earphones", "A burned CD in a paper sleeve", "A chunky desktop keyboard"]
+Face Reference: "Use attached photos for the matching person's face when provided; if none are attached, invent both faces"
+Format: "4:3 landscape"

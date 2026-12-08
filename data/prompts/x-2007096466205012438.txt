@@ -1,0 +1,6 @@
+{
+"image_prompt": {
+"subject_and_scene": "A raw, hyper-realistic documentary photograph of a young woman recovering from a severe rhinoplasty surgery, lying in a hospital bed, actively crying. Her face is heavily bandaged with a large nasal cast. Her eyes are red, glassy, and swollen, with fresh tears streaking down her bruised cheeks. Intense dark purple bruising around the eyes. Her expression is one of deep distress, pain, and sadness. She wears a simple blue t-shirt. Clinical setting, rumpled pillows.",
+"camera_and_composition": "Front-facing selfie photograph, eye-level camera, straight-on angle, centered composition.",
+"lighting": "Soft, even, diffused natural light illuminating the face from the front, no harsh highlights, no side light spill, no strong backlight, no blown highlights, balanced exposure across the face.",
+"technical_details_and_parameters": "Ultra-detailed skin texture showing wetness from tears. Vertical photograph. --ar 3:4 --style raw --v 6.0"

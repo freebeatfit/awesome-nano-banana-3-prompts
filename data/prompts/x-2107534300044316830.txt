@@ -1,0 +1,16 @@
+{
+  "scene": "black chalkboard menu in a wooden frame, hand-lettered in white and yellow chalk, standing on the counter of a small corner coffee shop, shot straight-on, eye level, shallow depth of field on the background only",
+  "text_exact": {
+    "headline": "THE MORNING CUP",
+    "menu_lines_in_order": [
+      "Flat White - £3.40",
+      "抹茶ラテ - £4.10",
+      "قهوة عربية - £2.90",
+      "मसाला चाय - £3.00",
+      "Almond Croissant - £3.25"
+    ],
+    "footer": "Open 7am - 4pm  |  Card only",
+    "small_print_bottom_right": "Oat milk +40p"
+  },
+  "rules": ["render every character exactly as written", "Arabic reads right-to-left with correct letter joining", "no extra words, no invented items", "board text fully legible and in focus"]
+}

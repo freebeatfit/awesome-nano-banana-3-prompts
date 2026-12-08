@@ -1,0 +1,23 @@
+"subject": {
+    "person": "Young woman with an elegant, professional appearance",
+    "hair": "Dark brown, styled in a polished, wavy shoulder-length bob cut",
+    "facial_features": "Defined eyebrows, warm brown eyes, soft natural makeup, neutral-toned lipstick",
+    "jewelry": "Art Deco style dangling geometric silver earrings"
+  },
+  "outfit": {
+    "suit": "Tailored deep blue blazer and matching slim-fit trousers",
+    "blouse": "Silk button-down shirt featuring an intricate teal, cream, and gold botanical/artistic pattern",
+    "accessories": "Black leather belt with a decorative silver buckle",
+    "footwear": "Dark grey or metallic pointed-toe Mary Jane heels"
+  },
+  "setting": {
+    "environment": "Modern professional office",
+    "background_elements": "Large floor-to-ceiling windows with a city skyline view, a wooden desk, a sleek office chair, indoor plants, and framed artwork on the wall",
+    "lighting": "Bright, natural daylight with soft, professional studio lighting"
+  },
+  "composition": {
+    "style": "Three-panel professional portrait collage",
+    "layout": "Left: Close-up bust shot; Center: Full-body standing shot with arms crossed; Right: Macro close-up shot focused on face and earrings",
+    "quality": "Photorealistic, 4k resolution, high-end commercial photography style, sharp focus, crisp textures"
+  }
+}

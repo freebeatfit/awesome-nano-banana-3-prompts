@@ -1,0 +1,8 @@
+{
+"ratio": "3:4",
+"subject": "Feminine young woman with soft features and large expressive eyes, platinum blonde hair, lying down and taking a casual selfie, lips gently puckered in a soft kiss expression, slightly full lips with a natural soft pink tone",
+"environment": "Low-light indoor setting, dark and moody atmosphere, heavy digital grain and visible noise, lo-fi aesthetic, slightly blurred and soft focus, imperfect exposure, low-resolution feel, muted and desaturated colors, shadow-heavy image, subtle green-gray undertones, raw and unpolished look, nostalgic early-digital camera texture",
+"appearance": "Wearing natural minimal makeup, visible mascara on lashes with slightly clumpy real-life texture, black large-frame glasses with feminine proportions, septum piercing on nose, delicate minimal necklace",
+"clothing": "Wearing a thick-strap grey tank top, soft casual fabric, relaxed intimate vibe, with a subtle dark lace detail gently visible beneath the neckline, delicate and understated",
+"background": "Pink pillow visible in the background, cozy night-time ambience",
+"mood": "Candid, authentic, unfiltered realism, accidental beauty, imperfect sensor noise, soft contrast, intimate but casual mood"

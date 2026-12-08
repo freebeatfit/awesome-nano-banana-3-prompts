@@ -1,0 +1,13 @@
+Create an ultra-realistic cinematic fashion editorial portrait using the uploaded reference image as the ABSOLUTE SOURCE OF TRUTH for the subject's identity.
+
+IDENTITY LOCK — ALR: Preserve the subject's exact facial identity, facial structure, proportions, eyes, nose, lips, jawline, skin tone, and all distinctive features. Maintain unmistakable facial resemblance with zero identity drift. Do not beautify, reinterpret, or alter the face.
+
+SCENE & POSE: A vertical medium close-up portrait, photographed from a slightly low angle. The subject stands in a three-quarter pose, chin slightly raised, gazing upward toward the left with a calm, confident expression and slightly parted lips.
+
+STYLING: Oversized vibrant red hooded jacket with a front zipper, adjustable waist drawstrings, layered red clothing, and a delicate dark necklace with a small metallic pendant. Oversized round sunglasses with thin metallic frames, translucent amber-orange lenses, and realistic environmental reflections.
+
+LIGHTING & ATMOSPHERE: Warm directional sunlight from the upper left, illuminating the face and clothing with rich amber highlights and dramatic deep shadows. Dark muted olive-gray indoor background.
+
+PHOTOGRAPHY: Ultra-realistic cinematic fashion photography, natural skin texture, detailed fabric folds, realistic reflections, dramatic chiaroscuro lighting, warm cinematic color grading, 85mm portrait lens, shallow depth of field, vertical 9:16 composition.
+
+STRICT RULE: The reference image controls facial identity exclusively. Never change, replace, or reinterpret the subject's identity.

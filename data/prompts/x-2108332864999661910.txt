@@ -1,0 +1,72 @@
+{
+  "prompt": {
+    "style": "authentic candid street-style photograph, early-2000s inspired fashion aesthetic, realistic smartphone photography, slightly grainy film-like texture",
+    "subject": {
+      "gender": "young woman",
+      "appearance": "young South Asian woman with warm medium skin tone, long dark brown wavy hair parted near the center, naturally full eyebrows, soft facial features",
+      "expression": "calm, confident, slightly serious expression while looking directly toward the camera",
+      "pose": "standing on a pedestrian crossing, photographed from a high overhead angle, looking upward toward the camera, both hands casually placed near the front pockets of her jeans"
+    },
+    "outfit": {
+      "top": "fitted white asymmetrical one-shoulder crop top with subtle ruched fabric",
+      "bottom": "loose-fitting low-rise washed blue denim jeans with a relaxed baggy silhouette",
+      "footwear": "white sneakers, partially visible",
+      "accessories": [
+        "small rectangular black sunglasses",
+        "short pearl necklace",
+        "multiple chunky silver bangles on both wrists",
+        "silver rings",
+        "layered silver chain belt hanging loosely around the waist"
+      ]
+    },
+    "hair": {
+      "style": "long, voluminous naturally wavy dark brown hair flowing over both shoulders",
+      "texture": "slightly tousled with individual strands visible",
+      "movement": "subtle natural movement from outdoor breeze"
+    },
+    "environment": {
+      "location": "urban street intersection",
+      "ground": "dark textured asphalt with broad white pedestrian crossing stripes",
+      "background": "only the street surface and crosswalk visible due to the steep overhead camera angle",
+      "lighting": "strong warm late-afternoon golden sunlight creating defined shadows across the asphalt",
+      "shadows": "long diagonal architectural or environmental shadows crossing the pedestrian stripes"
+    },
+    "composition": {
+      "camera_angle": "high-angle overhead shot looking downward at approximately 60–70 degrees",
+      "framing": "vertical portrait composition, subject centered in the frame from head to below the knees",
+      "perspective": "slightly wide smartphone lens perspective",
+      "orientation": "vertical 4:5",
+      "subject_position": "woman positioned slightly toward the center-left while looking directly upward into the lens"
+    },
+    "photographic_quality": {
+      "camera": "modern smartphone camera",
+      "look": "authentic Instagram street-fashion photograph",
+      "color": "warm golden-hour tones with slightly muted blacks and natural skin tones",
+      "texture": "visible fine film grain and realistic asphalt texture",
+      "dynamic_range": "natural contrast with slightly blown warm highlights",
+      "retouching": "minimal, natural skin texture preserved",
+      "depth": "sharp subject with realistic environmental detail"
+    },
+    "negative_prompt": [
+      "studio photography",
+      "artificial posing",
+      "heavy makeup",
+      "beauty filter",
+      "plastic skin",
+      "excessive skin smoothing",
+      "unrealistic body proportions",
+      "extra fingers",
+      "deformed hands",
+      "extra limbs",
+      "distorted sunglasses",
+      "duplicate jewelry",
+      "blurred face",
+      "oversaturated colors",
+      "extreme HDR",
+      "cinematic bokeh",
+      "text",
+      "watermark",
+      "logo"
+    ]
+  }
+}

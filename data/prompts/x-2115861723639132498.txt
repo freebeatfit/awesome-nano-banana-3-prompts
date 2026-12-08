@@ -1,0 +1,29 @@
+2x2 grid, 16:9, do this for 4 x fortune 500 companies: CONCEPT ANCHOR 1: "Cute chibi cultural character — oversized head, simplified features, toy-like proportions, expressive pose, collectible mascot energy"
+
+::
+
+CONCEPT ANCHOR 2: "Typographic object logo — letters physically become the subject’s shape or container"
+
+::
+
+CONCEPT ANCHOR 3: "Floating pictogram aura — abstract icons, smell lines, motion marks, mini symbols, cultural shorthand, simple hand-drawn marks"
+
+INSTRUCTION:
+Find the exact visual center of these styles.
+Ignore the literal food, animal, drink, and location.
+Make the style transform any subject.
+
+Render $ SUBJECT as a cute cultural idol poster where a toy-like character presents the subject while the typography and surrounding icons become part of the visual storytelling.
+
+STYLE RULES:
+- Create one central chibi mascot or simplified character embodying $ SUBJECT’s attitude.
+- Give it one iconic prop, object, tool, container, or symbolic item related to the subject.
+- Turn the subject’s name into huge bold typography behind, below, or integrated into the character.
+- Add black pictogram icons around the figure like a thought cloud, aroma cloud, idea burst, or cultural sticker sheet.
+- Use simplified facial features, chunky shapes, rounded toy proportions, and clean silhouette.
+- Add poster-style microtext: side notes, slogans, tiny labels, category words, and cultural phrases.
+- Use a strong graphic hierarchy: big title, central mascot, prop, icon aura, slogan.
+- The final look should feel like a sticker, merch graphic, food poster, album cover, or collectible toy box art.
+
+OUTPUT:
+A playful chibi-poster identity where $ SUBJECT becomes a cute mascot surrounded by symbolic icons and bold typographic branding.

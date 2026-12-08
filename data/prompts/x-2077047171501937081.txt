@@ -1,0 +1,39 @@
+"image_composition": "A three-panel composite image featuring the same female subject in different settings.",
+  "subject_details": {
+    "gender": "Female",
+    "appearance": "Young adult with long, dark, wavy hair, warm skin tone, and a friendly, expressive face.",
+    "expressions": "Varied: focused, engaged, and joyful."
+  },
+  "panel_1": {
+    "setting": "Modern home office environment.",
+    "activity": "Working as a software developer.",
+    "visual_elements": {
+      "clothing": "Cozy, neutral-toned knitted patterned sweater.",
+      "accessories": "Blue-light blocking glasses.",
+      "environment": "Desk setup with dual monitors showing code, a laptop, a notebook, a mouse, and office supplies. Warm ambient lighting, indoor plants, and a comfortable ergonomic chair."
+    }
+  },
+  "panel_2": {
+    "setting": "Bright, sunlit artist's studio.",
+    "activity": "Painting on a canvas.",
+    "visual_elements": {
+      "clothing": "White long-sleeve top under a paint-stained denim apron.",
+      "hairstyle": "Casual high ponytail.",
+      "environment": "Wooden easel with a canvas, various art supplies including brushes in a jar, tubes of paint on a table, and other paintings visible in the background. Large windows providing natural light."
+    }
+  },
+  "panel_3": {
+    "setting": "A bustling European-style city street at golden hour.",
+    "activity": "Walking and smiling, enjoying a stroll.",
+    "visual_elements": {
+      "clothing": "Vibrant red floral wrap dress.",
+      "accessories": "Canvas tote bag, holding a reusable coffee cup and a book.",
+      "environment": "Cobblestone street, historic architecture in the background, tram tracks, and blurred figures of other pedestrians. The atmosphere is warm, golden, and cinematic."
+    }
+  },
+  "technical_specifications": {
+    "style": "Photorealistic, high-quality professional photography.",
+    "resolution": "4k, ultra-detailed.",
+    "lighting": "Natural lighting in studio/outdoor, soft warm interior lighting for the office scene.",
+    "composition": "Triptych layout, clean framing, balanced color palette."
+  }

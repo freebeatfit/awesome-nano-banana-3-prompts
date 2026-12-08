@@ -1,0 +1,47 @@
+name: Add a Nano Banana 3 prompt
+description: Share a full prompt and the creator's original X or Reddit post.
+title: 'Add prompt: '
+body:
+  - type: input
+    id: original-post
+    attributes:
+      label: Creator’s original post
+      description: Link to the X or Reddit post with the generated image. Include a separate reply link below if the creator shared the prompt in a reply.
+      placeholder: https://x.com/creator/status/123456789
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Full prompt
+      description: Paste the prompt exactly as the creator shared it (no promotional links or ads). Include the creator’s reply URL if applicable.
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Short English title
+      description: Describe what the viewer sees.
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options:
+        - Text to image (t2i)
+        - Photo edit (needs an input photo)
+    validations:
+      required: true
+  - type: dropdown
+    id: model
+    attributes:
+      label: Model posted for
+      options:
+        - Nano Banana 3
+        - Nano Banana 2.1
+        - Nano Banana 2
+        - Nano Banana Pro
+        - Nano Banana
+    validations:
+      required: true

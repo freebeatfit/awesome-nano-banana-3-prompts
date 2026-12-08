@@ -1,0 +1,14 @@
+2x2 grid, do this for 4 popular objects, including Tesla Optimus Robot {<instructions>
+Input = Rigid Object 
+Act as a Surrealist Painter (Dali style) but photoreal.
+Function Melt_It ($ Object)
+ Anchor:  `[$Object] :: [Melting Wax/Plastic]::5`
+ Morphology:  `Surrealist distortion, [$Object] losing its structural integrity and dripping like hot wax, pooling on the floor, stretching and warping while retaining identifiable features::4`
+ Material Physics:  `Viscous fluid dynamics, semi-solid state, glossy wet sheen, stretching textures, realistic melting physics::3`
+ Illumination:  `Hot desert sun, hard shadows, high contrast, warm color palette::2`
+ Render Stack  `Surrealist photography, 8k, sharp focus, Salvador Dali aesthetic in Unreal Engine::1`
+ Negative:  `[Solid, rigid, straight lines, cold, frozen, broken shards]:: -1`
+ Output: Generate prompt for [$Object].
+</instructions>
+
+}

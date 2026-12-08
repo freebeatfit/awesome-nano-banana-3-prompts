@@ -1,0 +1,16 @@
+{
+  "shot": "top-down flat lay, 90-degree overhead, photorealistic, sharp focus edge to edge",
+  "surface": "weathered oak table",
+  "lighting": "soft north-facing window light from the top edge of frame",
+  "objects": [
+    "exactly 3 red apples in the top-left corner",
+    "exactly 7 silver paperclips in a straight horizontal line along the bottom edge",
+    "a round analogue wall clock in the centre with hands clearly showing 10:42",
+    "one blue ceramic mug, handle pointing right, in the top-right corner",
+    "exactly 5 yellow pencils fanned out to the left of the clock",
+    "a single green leaf resting on top of the mug rim",
+    "2 white dice showing a 6 and a 3, bottom-right corner",
+    "an open notebook on the right of the clock with the handwritten word 'ADHERENCE'"
+  ],
+  "rules": ["every count is exact", "every position is exact", "no other objects, no people, no hands, no extra fruit"]
+}

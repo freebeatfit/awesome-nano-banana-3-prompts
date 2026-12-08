@@ -1,0 +1,56 @@
+{
+  "aspect_ratio": "9:16",
+  "subject": "The same instantly recognizable beautiful woman, perfectly consistent in face, hair, skin and body, captured in a bold, cinematic street-luxury moment",
+  "appearance": {
+    "hair": "sleek high ponytail with a few loose strands, glossy chestnut brown, subtle wind lift",
+    "face": "identical refined face, captivating eyes with a calm intimidating focus, clean natural makeup, softly defined cheekbones, neutral lips",
+    "skin": "realistic natural skin texture, subtle glow from neon reflections, visible pores, no smoothing",
+    "body": "consistent sculptural hourglass silhouette, strong posture, long powerful legs, elegant athletic definition"
+  },
+  "outfit": {
+    "top": "black structured corset-inspired blazer top (fully fashion, not lingerie), sharp lapels, cinched waist, matte premium fabric",
+    "bottom": "high-waisted charcoal tailored wide-leg trousers with a long clean drape and slit detail at the ankle",
+    "outer_layer": "short cropped leather jacket in deep espresso brown, slightly oversized shoulders, worn open",
+    "details": "clean silhouette, elevated street couture, confident and refined without vulgarity",
+    "accessories": {
+      "jewelry": "single statement ear cuff in brushed gold, no necklace",
+      "footwear": "black pointed-toe stiletto ankle boots with minimal detailing",
+      "extra": "small structured mini-bag in ivory with a short handle"
+    }
+  },
+  "pose": "standing centered in frame mid-crosswalk, one foot forward like a runway step paused in time; shoulders squared, chin slightly down with eyes locked into the lens; one hand lifting the jacket collar against the wind, the other holding the mini-bag low by her thigh; expression controlled, fearless, magnetic",
+  "setting": {
+    "location": "high-end downtown street corner at night",
+    "environment": "wet asphalt reflecting neon signage, passing blurred headlights, faint mist in the air",
+    "background": "luxury storefront glass, glowing city billboards, distant traffic bokeh"
+  },
+  "lighting": {
+    "type": "neon cinematic night lighting",
+    "sources": [
+      "bright magenta and cyan neon reflections from nearby signage",
+      "soft warm headlight glow from behind for depth",
+      "subtle rim light catching hair edges and shoulders"
+    ],
+    "effect": "high-contrast editorial mood, glossy reflections on pavement, dramatic depth with smooth gradients"
+  },
+  "camera": {
+    "style": "high-end cinematic fashion street photography",
+    "perspective": "eye-level with slight forward push-in, giving intimacy and power without distortion",
+    "focus": "tack-sharp on her eyes and face, creamy falloff into motion blur behind",
+    "depth_of_field": "moderate shallow cinematic separation"
+  },
+  "style": {
+    "aesthetic": "luxury street editorial with cinematic grit",
+    "mood": "dominant, iconic, effortless authority",
+    "realism": "hyper-realistic, tactile, premium",
+    "avoid": [
+      "rooftops",
+      "rainfall on skin emphasis",
+      "beach aesthetics",
+      "gym visuals",
+      "bikini or lingerie looks",
+      "plastic skin",
+      "static mannequin pose"
+    ]
+  }
+}

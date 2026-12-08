@@ -1,0 +1,47 @@
+{
+  "image_type": "candid editorial flash photograph, photorealistic",
+  "aspect_ratio": "9:16 vertical",
+  "camera": {
+    "shot": "medium close-up from waist up, subject slightly right of center, plate cropped at the bottom edge",
+    "angle": "slightly low, close angle with the camera just above table height, tilted a little",
+    "lens": "35mm wide-ish lens, mild wide-angle perspective",
+    "focus": "sharp throughout, deep depth of field",
+    "style": "point-and-shoot direct flash, fashion-zine street food aesthetic"
+  },
+  "lighting": {
+    "type": "harsh direct on-camera flash",
+    "effects": "bright specular highlights on skin, noodles and sunglasses; hard dark shadow of her head and hair cast onto the tiled wall behind her to the right; slight falloff toward the corners",
+    "color_grade": "warm, punchy, saturated, slightly yellow-orange tones, crisp contrast"
+  },
+  "subject": {
+    "description": "young woman in her mid twenties with a South Asian appearance",
+    "skin": "warm medium-tan skin, real and unretouched, visible pores, a few small blemishes and faint freckles on the cheeks and forehead, natural flash shine on the nose and cheekbones",
+    "face_details": "small dark mole on the forehead just above one eyebrow, thick natural dark eyebrows slightly uneven with individual hairs visible",
+    "hair": "long, dark brown-black, wavy and messy, loosely pulled half back with frizzy flyaways and fine stray strands around the crown and temples, the rest falling over her shoulder",
+    "expression": "eyes half closed behind the lenses, lips puckered mid-slurp, absorbed in eating",
+    "pose": "turned three-quarters to the left, head tilted slightly, slurping a mouthful of noodles; right hand raised at the left edge of the frame holding wooden chopsticks loaded with noodles that hang in long strands down to the plate"
+  },
+  "accessories": {
+    "sunglasses": "chunky off-white wraparound sport sunglasses with amber-orange tinted lenses, her eyes faintly visible through them",
+    "earrings": "small gold hoop earrings",
+    "necklace": "thin silver chain with a small silver pendant",
+    "nails": "glossy red nail polish"
+  },
+  "outfit": {
+    "garment": "dark navy-charcoal cotton short-sleeve shirt dress",
+    "details": "oversized rounded collar flaps with orange contrast topstitching along every seam, black crochet lace inserts at the neckline and shoulder, round brown wooden buttons, small colorful bead dangles and tiny charms hanging from the collar edges, pale shell buttons down the front placket"
+  },
+  "food_and_props": {
+    "dish": "big pile of stir-fried wide flat wheat noodles with ground pork, bok choy and green scallion pieces, glossy with sauce",
+    "plate": "white disposable plate with a scalloped embossed rim",
+    "chopsticks": "plain light wooden chopsticks",
+    "table": "dark varnished wooden table"
+  },
+  "background": {
+    "setting": "small no-frills Chinese noodle shop interior",
+    "walls": "white square ceramic wall tiles with grout lines and a horizontal band of small pink and mauve mosaic tiles at shoulder height",
+    "signage": "a large glossy food poster on the wall behind her showing plates of raw sliced beef and hot pot ingredients with Chinese characters, a number and a red price tag; a red and white 'NO SMOKING' sign with a crossed-out cigarette icon on the right"
+  },
+  "realism": "real candid photograph, natural imperfections, visible skin texture, slight motion in the hanging noodles, no airbrushing, no beauty filter",
+  "negative_prompt": "no text overlays, no emoji, no speech bubble, no watermark, no logo, no smooth plastic skin, no extra fingers, no distorted chopsticks, no cartoon look"
+}

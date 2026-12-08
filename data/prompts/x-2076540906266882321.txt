@@ -1,0 +1,25 @@
+"image_composition": {
+    "layout": "Collage of three distinct scenes featuring the same female subject.",
+    "style": "4k resolution, cinematic lighting, photorealistic, high detail."
+  },
+  "panel_1_left": {
+    "subject": "Young woman with long dark wavy hair, elegant facial features.",
+    "pose": "Standing, leaning against a glass storefront at night, looking towards the camera.",
+    "outfit": "Vibrant red pantsuit consisting of a structured blazer and matching tailored trousers over a matching red top.",
+    "accessories": "Gold wristwatch, small gold hoop earrings.",
+    "setting": "Urban city street at night, illuminated by neon signs in Chinese characters and blurred city lights in the background."
+  },
+  "panel_2_top_right": {
+    "subject": "Same young woman, joyful expression, hair styled in an intricate braided updo.",
+    "pose": "Standing outdoors, holding a coconut with a straw, smiling naturally.",
+    "outfit": "Silk halter-neck top with a white, navy, and gold pattern, paired with beige linen trousers.",
+    "setting": "Resort or tropical poolside setting, lush green tropical plants, palm trees, golden hour lighting."
+  },
+  "panel_3_bottom_right": {
+    "subject": "Same young woman, serene expression, hair styled in a sleek low bun.",
+    "pose": "Sitting gracefully, looking down demurely.",
+    "outfit": "Rich dark emerald green ethnic Indian lehenga choli with intricate gold embroidery and a matching sheer dupatta.",
+    "accessories": "Large ornate gold jhumka earrings, small clutch bag.",
+    "setting": "Festive indoor event, bokeh lighting from hanging fairy lights or chandeliers in the background, elegant atmosphere."
+  }
+}
