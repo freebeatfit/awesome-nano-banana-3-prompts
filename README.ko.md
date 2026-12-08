@@ -10,7 +10,7 @@
 
 **[▶ 지금 이미지 만들기 →](https://freebeat.ai/nano-banana-3?utm_source=github&utm_medium=awesome_repo&utm_campaign=nanobanana3)**
 
-Nano Banana 3(일명 Neon Banana 3)는 Nano Banana Pro와 Nano Banana 2 / 2.1의 뒤를 잇는 Google의 차세대 이미지 생성·편집 모델입니다. **4K 출력**, **투명 PNG 배경**, **마스크 인페인팅** 지원이 예상되며, 아래 프롬프트는 모두 실제 크리에이터 게시물에서 검증되었습니다.
+Google은 2026년 12월 8일 **Nano Banana 3**(공식 명칭 **Gemini Nano Banana 3**, 출시 전 별칭 *Neon Banana 3*)를 출시했습니다. **정밀한 객체 단위 및 마스크 편집**, **레이어 분해**, **실시간 편집 가능한 텍스트가 포함된 레이어 SVG**, **투명 배경**, **참조 이미지 기반 커스텀 스타일**, **네이티브 1K/2K 생성 및 4K/8K 업스케일**을 지원합니다. 아래의 모든 프롬프트는 크리에이터의 공개 게시물(Nano Banana 2.1 / Pro / 2)에서 검증되었으며 Nano Banana 3에서 바로 실행할 수 있습니다. 새로운 Nano Banana 3 게시물은 매일 동기화를 통해 추가됩니다.
 
 ## 프롬프트 복사 또는 Freebeat에서 원클릭
 

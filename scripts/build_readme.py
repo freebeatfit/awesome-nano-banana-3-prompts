@@ -59,8 +59,8 @@ LABELS = {
         "English",
         "{prompts} prompts from {creators} creators, updated daily",
         "Make one now",
-        "Nano Banana 3 (aka Neon Banana 3) is Google’s upcoming image generation and editing model, building on Nano Banana Pro and Nano Banana 2 / 2.1. "
-        "It is expected to bring **4K output**, **transparent PNG backgrounds**, and **mask inpainting** — every prompt below is verified from public creator posts and ready to run.",
+        "Google released **Nano Banana 3** (officially **Gemini Nano Banana 3**; nicknamed *Neon Banana 3* before launch) on December 8, 2026, bringing **precise object-level and mask edits**, **layer decomposition**, **layered SVG with live editable text**, **transparent backgrounds**, **custom styles from reference images**, and **native 1K/2K generation with upscale to 4K/8K**. "
+        "Every prompt below is verified from a public creator post (Nano Banana 2.1, Pro and 2) and is ready to run on Nano Banana 3; new Nano Banana 3 posts join through the daily sync.",
         "Copy a prompt vs. one click on Freebeat",
         ("Copy a prompt", "Open it in Freebeat"),
         (
@@ -91,8 +91,8 @@ LABELS = {
         "Português",
         "{prompts} prompts de {creators} criadores, com atualização diária",
         "Crie uma imagem agora",
-        "O Nano Banana 3 (também chamado de Neon Banana 3) é o próximo modelo de geração e edição de imagens do Google, evoluindo a linha Nano Banana Pro e Nano Banana 2 / 2.1. "
-        "Espera-se que traga **saída em 4K**, **PNG transparente** e **inpainting com máscara** — cada prompt abaixo foi verificado no post original e está pronto para rodar.",
+        "O Google lançou o **Nano Banana 3** (oficialmente **Gemini Nano Banana 3**; apelidado de *Neon Banana 3* antes do lançamento) em 8 de dezembro de 2026, trazendo **edição precisa de objetos e por máscara**, **decomposição em camadas**, **SVG em camadas com texto editável ao vivo**, **fundos transparentes**, **estilos personalizados a partir de imagens de referência** e **geração nativa em 1K/2K com upscale para 4K/8K**. "
+        "Cada prompt abaixo foi verificado em uma postagem pública de criador (Nano Banana 2.1, Pro e 2) e está pronto para rodar no Nano Banana 3; novas postagens de Nano Banana 3 entram pela sincronização diária.",
         "Copiar um prompt ou abrir com um clique no Freebeat",
         ("Copie um prompt", "Abra no Freebeat"),
         (
@@ -123,8 +123,8 @@ LABELS = {
         "Español",
         "{prompts} prompts de {creators} creadores, con actualizaciones diarias",
         "Crea una imagen ahora",
-        "Nano Banana 3 (también conocido como Neon Banana 3) es el próximo modelo de generación y edición de imágenes de Google, sucesor de Nano Banana Pro y Nano Banana 2 / 2.1. "
-        "Se espera que incluya **salida en 4K**, **PNG transparente** e **inpainting con máscara**; cada prompt siguiente está verificado en la publicación original y listo para usar.",
+        "Google lanzó **Nano Banana 3** (oficialmente **Gemini Nano Banana 3**; apodado *Neon Banana 3* antes del lanzamiento) el 8 de diciembre de 2026, con **edición precisa de objetos y mediante máscara**, **descomposición en capas**, **SVG en capas con texto editable en vivo**, **fondos transparentes**, **estilos personalizados a partir de imágenes de referencia** y **generación nativa en 1K/2K con escalado hasta 4K/8K**. "
+        "Cada prompt a continuación está verificado a partir de una publicación pública de un creador (Nano Banana 2.1, Pro y 2) y listo para ejecutarse en Nano Banana 3; las nuevas publicaciones de Nano Banana 3 se incorporan con la sincronización diaria.",
         "Copiar un prompt o abrirlo en Freebeat con un clic",
         ("Copia un prompt", "Ábrelo en Freebeat"),
         (
@@ -155,8 +155,8 @@ LABELS = {
         "日本語",
         "{creators} 人のクリエイターによる {prompts} 件のプロンプトを毎日更新",
         "今すぐ画像を作る",
-        "Nano Banana 3（通称 Neon Banana 3）は、Nano Banana Pro および Nano Banana 2 / 2.1 の後継となる Google の次世代画像生成・編集モデルです。"
-        "**4K 出力**、**透過 PNG 背景**、**マスク指定インペインティング**への対応が期待されています。以下のプロンプトはすべて実際の投稿から検証済みです。",
+        "Google は 2026 年 12 月 8 日に **Nano Banana 3**（正式名称：**Gemini Nano Banana 3**、発表前の通称：*Neon Banana 3*）をリリースしました。**精密なオブジェクト単位・マスク編集**、**レイヤー分解**、**ライブ編集可能なテキスト付きレイヤー SVG**、**透過背景**、**参照画像からのカスタムスタイル**、**ネイティブ 1K/2K 生成と 4K/8K アップスケール**に対応しています。"
+        "以下のプロンプトはすべてクリエイターの公開投稿（Nano Banana 2.1 / Pro / 2）から検証済みで、Nano Banana 3 でそのまま実行できます。新しい Nano Banana 3 の投稿は毎日の同期で追加されます。",
         "プロンプトをコピーするか、Freebeat でワンクリック",
         ("プロンプトをコピー", "Freebeat で開く"),
         (
@@ -187,8 +187,8 @@ LABELS = {
         "한국어",
         "크리에이터 {creators}명의 프롬프트 {prompts}개, 매일 업데이트",
         "지금 이미지 만들기",
-        "Nano Banana 3(일명 Neon Banana 3)는 Nano Banana Pro와 Nano Banana 2 / 2.1의 뒤를 잇는 Google의 차세대 이미지 생성·편집 모델입니다. "
-        "**4K 출력**, **투명 PNG 배경**, **마스크 인페인팅** 지원이 예상되며, 아래 프롬프트는 모두 실제 크리에이터 게시물에서 검증되었습니다.",
+        "Google은 2026년 12월 8일 **Nano Banana 3**(공식 명칭 **Gemini Nano Banana 3**, 출시 전 별칭 *Neon Banana 3*)를 출시했습니다. **정밀한 객체 단위 및 마스크 편집**, **레이어 분해**, **실시간 편집 가능한 텍스트가 포함된 레이어 SVG**, **투명 배경**, **참조 이미지 기반 커스텀 스타일**, **네이티브 1K/2K 생성 및 4K/8K 업스케일**을 지원합니다. "
+        "아래의 모든 프롬프트는 크리에이터의 공개 게시물(Nano Banana 2.1 / Pro / 2)에서 검증되었으며 Nano Banana 3에서 바로 실행할 수 있습니다. 새로운 Nano Banana 3 게시물은 매일 동기화를 통해 추가됩니다.",
         "프롬프트 복사 또는 Freebeat에서 원클릭",
         ("프롬프트 복사", "Freebeat에서 열기"),
         (
@@ -219,8 +219,8 @@ LABELS = {
         "Deutsch",
         "{prompts} Prompts von {creators} Kreativen, täglich aktualisiert",
         "Jetzt ein Bild erstellen",
-        "Nano Banana 3 (auch Neon Banana 3) ist Googles kommendes Modell für Bildgenerierung und -bearbeitung nach Nano Banana Pro sowie Nano Banana 2 / 2.1. "
-        "Erwartet werden **4K-Ausgabe**, **transparente PNG-Hintergründe** und **Masken-Inpainting** — jeder Prompt unten ist am Originalbeitrag geprüft und sofort startklar.",
+        "Google hat **Nano Banana 3** (offiziell **Gemini Nano Banana 3**; vor dem Start als *Neon Banana 3* bekannt) am 8. Dezember 2026 veröffentlicht — mit **präziser Objekt- und Maskenbearbeitung**, **Ebenenzerlegung**, **mehrschichtigem SVG mit live bearbeitbarem Text**, **transparenten Hintergründen**, **eigenen Stilen aus Referenzbildern** sowie **nativer 1K/2K-Erzeugung mit Upscaling auf 4K/8K**. "
+        "Jeder Prompt unten ist anhand eines öffentlichen Beitrags von Kreativen (Nano Banana 2.1, Pro und 2) geprüft und sofort für Nano Banana 3 einsatzbereit; neue Beiträge zu Nano Banana 3 kommen über die tägliche Synchronisierung hinzu.",
         "Prompt kopieren oder mit einem Klick in Freebeat öffnen",
         ("Prompt kopieren", "In Freebeat öffnen"),
         (
@@ -251,8 +251,8 @@ LABELS = {
         "Français",
         "{prompts} prompts de {creators} créateurs, avec une mise à jour quotidienne",
         "Créez une image maintenant",
-        "Nano Banana 3 (aussi appelé Neon Banana 3) est le prochain modèle de génération et de retouche d’images de Google, après Nano Banana Pro et Nano Banana 2 / 2.1. "
-        "Il devrait apporter la **sortie 4K**, les **PNG à fond transparent** et l’**inpainting par masque** — chaque prompt ci-dessous est vérifié sur le post d’origine et prêt à l’emploi.",
+        "Google a lancé **Nano Banana 3** (officiellement **Gemini Nano Banana 3** ; surnommé *Neon Banana 3* avant sa sortie) le 8 décembre 2026, avec **l’édition précise par objet et par masque**, la **décomposition en calques**, le **SVG en calques avec texte éditable en direct**, les **fonds transparents**, les **styles personnalisés à partir d’images de référence** et la **génération native 1K/2K avec mise à l’échelle jusqu’en 4K/8K**. "
+        "Chaque prompt ci-dessous est vérifié à partir d’une publication publique de créateur (Nano Banana 2.1, Pro et 2) et prêt à tourner sur Nano Banana 3 ; les nouvelles publications Nano Banana 3 s’ajoutent via la synchronisation quotidienne.",
         "Copier un prompt ou l’ouvrir en un clic dans Freebeat",
         ("Copiez un prompt", "Ouvrez-le dans Freebeat"),
         (
@@ -283,8 +283,8 @@ LABELS = {
         "简体中文",
         "收录 {creators} 位创作者的 {prompts} 条提示词，每日更新",
         "现在就做一张图",
-        "Nano Banana 3（又名 Neon Banana 3）是 Google 即将推出的新一代图像生成与编辑模型，承接 Nano Banana Pro 与 Nano Banana 2 / 2.1。"
-        "预计支持 **4K 出图**、**透明背景 PNG** 与 **蒙版局部重绘（Mask Inpainting）**——下方每条提示词均对照作者原帖核验，点开就能用。",
+        "Google 已于 2026 年 12 月 8 日正式发布 **Nano Banana 3**（官方名称 **Gemini Nano Banana 3**，发布前别称 *Neon Banana 3*），带来**精细的对象级与蒙版编辑**、**图层拆解**、**带可实时编辑文字的分层 SVG**、**透明背景**、**基于参考图的自定义风格**，以及**原生 1K/2K 出图并支持超分至 4K/8K**。"
+        "下方每条提示词均对照创作者公开原帖核验（来自 Nano Banana 2.1、Pro 和 2），可直接在 Nano Banana 3 上运行；新的 Nano Banana 3 帖子会通过每日同步加入。",
         "复制提示词，还是一键打开 Freebeat",
         ("复制提示词", "在 Freebeat 打开"),
         (

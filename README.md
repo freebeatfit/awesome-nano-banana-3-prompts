@@ -10,7 +10,7 @@
 
 **[▶ Make one now →](https://freebeat.ai/nano-banana-3?utm_source=github&utm_medium=awesome_repo&utm_campaign=nanobanana3)**
 
-Nano Banana 3 (aka Neon Banana 3) is Google’s upcoming image generation and editing model, building on Nano Banana Pro and Nano Banana 2 / 2.1. It is expected to bring **4K output**, **transparent PNG backgrounds**, and **mask inpainting** — every prompt below is verified from public creator posts and ready to run.
+Google released **Nano Banana 3** (officially **Gemini Nano Banana 3**; nicknamed *Neon Banana 3* before launch) on December 8, 2026, bringing **precise object-level and mask edits**, **layer decomposition**, **layered SVG with live editable text**, **transparent backgrounds**, **custom styles from reference images**, and **native 1K/2K generation with upscale to 4K/8K**. Every prompt below is verified from a public creator post (Nano Banana 2.1, Pro and 2) and is ready to run on Nano Banana 3; new Nano Banana 3 posts join through the daily sync.
 
 ## Copy a prompt vs. one click on Freebeat
 

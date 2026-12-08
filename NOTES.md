@@ -1,6 +1,6 @@
 # Sources & Sync Notes
 
-Generated on 2026-12-08 for `awesome-nano-banana-3-prompts` (targeting Google's upcoming Nano Banana 3 / Neon Banana 3 image model, seeded with verified creator prompts from Nano Banana 2.1, Nano Banana 2, Nano Banana Pro, and Nano Banana).
+Updated on 2026-12-09 for `awesome-nano-banana-3-prompts` (covering Google's Nano Banana 3 / Gemini Nano Banana 3 image model launched on 2026-12-08 — pre-launch nickname "Neon Banana 3" — alongside verified creator prompts from Nano Banana 2.1, Nano Banana Pro, Nano Banana 2, and Nano Banana that run on it).
 
 ## Published Summary
 
@@ -12,7 +12,7 @@ Generated on 2026-12-08 for `awesome-nano-banana-3-prompts` (targeting Google's 
   - Nano Banana Pro: 106
   - Nano Banana 2: 81
   - Nano Banana: 22
-  - Nano Banana 3: 0 (unreleased as of 2026-12-08; daily sync watches for `"nano banana 3"` and `"neon banana 3"` posts automatically)
+  - Nano Banana 3: 0 (launched 2026-12-08; launch-day sync on 2026-12-09 found 0 verified posts yet under existing rules; daily sync watches for `"nano banana 3"` and `"neon banana 3"` posts automatically)
 - **Per category:**
   - `portraits-fashion` (Portraits, Selfies & Fashion): 131
   - `anime-illustration` (Anime, 3D & Illustration): 55
@@ -34,7 +34,7 @@ Generated on 2026-12-08 for `awesome-nano-banana-3-prompts` (targeting Google's 
 
 ### Daily live discovery for Nano Banana 3 / Neon Banana 3
 1. **Reddit search** (`https://www.reddit.com/search.json?q="nano banana 3" OR "neon banana 3" prompt&sort=new&limit=25`) — currently returned `HTTP 403: Blocked` without OAuth from this host; `sync.py` logs and skips gracefully so daily runs continue cleanly.
-2. **Web search** (`https://html.duckduckgo.com/html/` querying `("nano banana 3" OR "neon banana 3") prompt site:x.com`) — loaded cleanly, 0 candidates yet (model not released).
+2. **Web search** (`https://html.duckduckgo.com/html/` querying `("nano banana 3" OR "neon banana 3") prompt site:x.com`) — loaded cleanly, 0 candidates yet on launch-day sync (2026-12-09).
 3. **Optional X Search API v2** (`https://api.x.com/2/tweets/search/recent`) — reads `X_BEARER_TOKEN` if configured as a GitHub Actions secret; skipped cleanly when unset. No other secrets are used.
 
 ### Verification rules applied to every entry

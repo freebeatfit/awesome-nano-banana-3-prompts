@@ -10,7 +10,7 @@
 
 **[▶ 现在就做一张图 →](https://freebeat.ai/nano-banana-3?utm_source=github&utm_medium=awesome_repo&utm_campaign=nanobanana3)**
 
-Nano Banana 3（又名 Neon Banana 3）是 Google 即将推出的新一代图像生成与编辑模型，承接 Nano Banana Pro 与 Nano Banana 2 / 2.1。预计支持 **4K 出图**、**透明背景 PNG** 与 **蒙版局部重绘（Mask Inpainting）**——下方每条提示词均对照作者原帖核验，点开就能用。
+Google 已于 2026 年 12 月 8 日正式发布 **Nano Banana 3**（官方名称 **Gemini Nano Banana 3**，发布前别称 *Neon Banana 3*），带来**精细的对象级与蒙版编辑**、**图层拆解**、**带可实时编辑文字的分层 SVG**、**透明背景**、**基于参考图的自定义风格**，以及**原生 1K/2K 出图并支持超分至 4K/8K**。下方每条提示词均对照创作者公开原帖核验（来自 Nano Banana 2.1、Pro 和 2），可直接在 Nano Banana 3 上运行；新的 Nano Banana 3 帖子会通过每日同步加入。
 
 ## 复制提示词，还是一键打开 Freebeat
 
