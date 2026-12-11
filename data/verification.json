@@ -9049,5 +9049,15 @@
     "reply_texts": [],
     "prompt": "A whimsical, folk-art style illustration featuring a vertical stack of six stylized cats. Each cat has a distinct pattern and color palette: the top cat is teal with geometric waves; the second is bright red with bold polka dot patterns; the third is yellow with intricate dark green vine illustrations; the fourth is mint green with tiny white flower prints; the fifth is yellow with intricate dark green vine illustrations; and the bottom cat is light pink with dark green botanical patterns. The cats are arranged in a compact, overlapping composition against a plain, off-white background. The art style is flat, decorative, and reminiscent of gouache or acrylic painting, with bold outlines and expressive, wide-eyed feline faces.",
     "likes": 5
+  },
+  "2130630939667787945": {
+    "status": "found",
+    "creator": "Tao100086",
+    "photos": [],
+    "language": "zh",
+    "text": "让Neon复刻了 @viktoroddy 刷屏的 Maison Crumb 可颂滚动网站，做了一版「山西油泼臊子面」。\n\n和 Google 刚开源的 nano-banana-parallax（2.5D 透明图层视差）不同，底层是两套逻辑：\n\n• nano-banana-parallax = 4K 静态透明分层，做的是「空间景深错位」，物体本身不变形 \n\n• 这套玩法 = Nano Banana 3 锁死机位出 6 张棚拍关键帧 → Gemini Omni 1.2 Flash 首尾帧生成 5 段连续变形视频 → ffmpeg 抽 476 帧 24fps WebP 绑 Canvas 随滚轮正反播放\n\n有点儿费额度，后台调用Gemini API 生成了201张图片，但是确实很不错的展示方式了。",
+    "reply_texts": [],
+    "prompt": "",
+    "likes": 618
   }
 }
